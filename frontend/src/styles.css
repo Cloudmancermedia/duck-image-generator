@@ -184,3 +184,97 @@ body {
 .examples li::before {
   content: "🦆 ";
 }
+
+/* Loading state styles */
+.loading-state {
+  text-align: center;
+  padding: 40px;
+  margin-top: 30px;
+}
+
+.duck-emoji {
+  font-size: 4rem;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.loading-state p {
+  color: #667eea;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* Error message styles */
+.error-message {
+  background: #fee;
+  border: 2px solid #fcc;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.error-message p {
+  color: #c33;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Duck result styles */
+.duck-result {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.success-message {
+  margin-bottom: 20px;
+}
+
+.success-message p {
+  color: #667eea;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.fallback-note {
+  color: #999;
+  font-size: 0.9rem;
+  font-weight: normal;
+}
+
+.duck-image {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin: 20px 0;
+}
+
+.button-secondary {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #667eea;
+  background: white;
+  border: 2px solid #667eea;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 20px;
+}
+
+.button-secondary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.button-secondary:active {
+  transform: translateY(0);
+}
